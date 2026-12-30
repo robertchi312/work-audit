@@ -23,17 +23,29 @@ Four chats, all mine, so take them as examples and not proof.
 
 ## Install
 
+You need [git](https://git-scm.com) and Python 3.9 or newer. Paste this into a terminal (Mac, Linux or Windows PowerShell):
+
 ```bash
-git clone https://github.com/robertchi312/work-audit ~/.claude/skills/work-audit
+git clone https://github.com/robertchi312/work-audit "$HOME/.claude/skills/work-audit"
 ```
 
-It works in every project after that. To update it: `git -C ~/.claude/skills/work-audit pull`. The script needs Python 3.9 or newer and nothing else.
+That's it. It works in every project, in every chat you open after that.
+
+To get the newest version later:
+
+```bash
+git -C "$HOME/.claude/skills/work-audit" pull
+```
 
 ## Use it
 
-1. Open a **new** chat in the same project. In the old one, Claude would be judging itself.
-2. Type `/work-audit`. It takes the newest other chat.
-3. Or say which one: `/work-audit the one about the login page`.
+1. Work with Claude Code like you always do.
+2. When you want to look back, open a **new** chat in the same project. In the old one, Claude would be judging itself.
+3. Type `/work-audit`. It takes the newest other chat. Or say which one:
+   - `/work-audit the one about the login page`
+   - `/work-audit yesterday evening`
+4. You get what went well, and at most three things worth changing, each with where it happened and why.
+5. Say which ones to do. Until then, nothing gets changed.
 
 ## How it works
 
